@@ -4,6 +4,6 @@ Esse repositório foi usado para a aplicação dos projetos 2 e 3 da cadeira de 
 
 O grupo que inciou o projeto (Ciclo 2) foi composto por Vitor, Tobias e Fábio.
 
-O grupo que expandiu o projeto (Ciclo 3) é composto por Gabriel Pieruccini Knopp (00594975), Thiago e Matheus.
+O grupo que expandiu o projeto (Ciclo 3) é composto por Gabriel, Thiago e Matheus.
 
 A Wiki, contanto, só abrange o progresso dos membros do grupo do Ciclo 3.
