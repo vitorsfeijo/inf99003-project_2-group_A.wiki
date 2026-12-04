@@ -1,0 +1,1 @@
+- Apresentamos as mudanças de acordo com os agentes de saude para o checkpoint
