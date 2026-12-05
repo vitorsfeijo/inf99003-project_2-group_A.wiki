@@ -3,5 +3,5 @@ Essa Wiki atua como um diário de logs do progresso e feitos de cada participant
 
 # Membros (Ciclo 3)
 * Gabriel Pieruccini Knopp - 00594975
-* Thiago Noll - 
-* Matheus - 
+* Thiago Noll da Fontoura - 00601238
+* Matheus Cezar - 00597894
